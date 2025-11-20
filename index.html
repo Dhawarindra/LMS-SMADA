@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SMADA PRESTASI | Portal Pembelajaran SMA Negeri 2 Madiun</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- CSS kamu sendiri -->
+  <link rel="stylesheet" href="./assets/css/base.css" />
+  <link rel="stylesheet" href="./assets/css/layout.css" />
+  <link rel="stylesheet" href="./assets/css/components.css" />
+</head>
+<body class="bg-page">
+
+  <!-- TOP NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <!-- Ganti src logo sesuai file kamu -->
+        <img src="./assets/img/logo-smada.png" alt="Logo SMA Negeri 2 Madiun" height="40" />
+        <div class="d-flex flex-column lh-1">
+          <span class="fw-bold text-brand">SMADA PRESTASI</span>
+          <small class="text-muted">Portal Pembelajaran SMA Negeri 2 Madiun</small>
+        </div>
+      </a>
+      <div class="d-none d-lg-flex align-items-center gap-3">
+        <span class="text-muted small">Belajar. Berkembang. Berprestasi.</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN SECTION -->
+  <main class="min-vh-100 d-flex align-items-center bg-page">
+    <div class="container py-5">
+      <div class="row g-4 align-items-center flex-column-reverse flex-lg-row">
+        <!-- LEFT: HERO TEXT -->
+        <div class="col-lg-7">
+          <div class="pe-lg-5">
+            <span class="badge bg-brand-soft text-brand fw-semibold mb-3">
+              Platform Resmi SMA Negeri 2 Madiun
+            </span>
+            <h1 class="display-5 fw-bold mb-3 text-title">
+              Satu Portal untuk <span class="text-brand">Belajar</span> dan
+              <span class="text-brand">Prestasi</span> Siswa SMADA
+            </h1>
+            <p class="lead text-muted mb-4">
+              SMADA PRESTASI menghubungkan siswa dan guru dalam satu ruang:
+              materi, tugas, nilai, refleksi belajar, hingga laporan perkembangan — 
+              semuanya terorganisir rapi dan mudah diakses dari HP maupun laptop.
+            </p>
+
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <div class="d-flex align-items-start gap-2">
+                  <div class="icon-dot bg-brand-soft"></div>
+                  <div>
+                    <h6 class="mb-1 fw-semibold">Dashboard personal siswa</h6>
+                    <small class="text-muted">
+                      Tugas mendekati deadline, jadwal ujian, dan progress nilai
+                      dalam satu tampilan.
+                    </small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="d-flex align-items-start gap-2">
+                  <div class="icon-dot bg-accent-soft"></div>
+                  <div>
+                    <h6 class="mb-1 fw-semibold">Ruang guru yang terstruktur</h6>
+                    <small class="text-muted">
+                      Kelola course, materi, tugas, serta nilai dengan workflow yang jelas.
+                    </small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#login-card" class="btn btn-brand btn-lg px-4">
+                Masuk ke SMADA PRESTASI
+              </a>
+              <div class="d-flex flex-column justify-content-center">
+                <small class="text-muted">
+                  Akses untuk Siswa, Guru, dan Admin Sekolah.
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: LOGIN CARD -->
+        <div class="col-lg-5">
+          <section id="login-card" class="auth-card card border-0 shadow-lg">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="h4 fw-bold mb-1 text-title">Masuk</h2>
+              <p class="text-muted mb-4">
+                Pilih peran kamu dan masuk ke akun SMADA PRESTASI.
+              </p>
+
+              <!-- ROLE TABS -->
+              <ul class="nav nav-pills nav-fill mb-4" id="roleTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="siswa-tab"
+                    data-bs-toggle="pill" data-bs-target="#tab-siswa"
+                    type="button" role="tab" aria-controls="tab-siswa"
+                    aria-selected="true" data-role="student">
+                    Siswa
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="guru-tab"
+                    data-bs-toggle="pill" data-bs-target="#tab-guru"
+                    type="button" role="tab" aria-controls="tab-guru"
+                    aria-selected="false" data-role="teacher">
+                    Guru
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="admin-tab"
+                    data-bs-toggle="pill" data-bs-target="#tab-admin"
+                    type="button" role="tab" aria-controls="tab-admin"
+                    aria-selected="false" data-role="admin">
+                    Admin
+                  </button>
+                </li>
+              </ul>
+
+              <div class="tab-content" id="roleTabsContent">
+                <!-- TAB SISWA -->
+                <div class="tab-pane fade show active" id="tab-siswa" role="tabpanel"
+                     aria-labelledby="siswa-tab" tabindex="0">
+                  <form class="auth-form" id="login-student-form">
+                    <input type="hidden" name="role" value="student" />
+                    <div class="mb-3">
+                      <label for="student-nis" class="form-label">NIS / Email</label>
+                      <input type="text" class="form-control" id="student-nis"
+                             placeholder="Masukkan NIS atau email" required />
+                    </div>
+                    <div class="mb-3">
+                      <label for="student-password" class="form-label">Kata sandi</label>
+                      <input type="password" class="form-control" id="student-password"
+                             placeholder="Masukkan kata sandi" required />
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="remember-student">
+                        <label class="form-check-label" for="remember-student">
+                          Ingat saya
+                        </label>
+                      </div>
+                      <a href="#" class="small text-brand text-decoration-none">
+                        Lupa kata sandi?
+                      </a>
+                    </div>
+                    <button type="submit" class="btn btn-brand w-100">
+                      Masuk sebagai Siswa
+                    </button>
+                  </form>
+                </div>
+
+                <!-- TAB GURU -->
+                <div class="tab-pane fade" id="tab-guru" role="tabpanel"
+                     aria-labelledby="guru-tab" tabindex="0">
+                  <form class="auth-form" id="login-teacher-form">
+                    <input type="hidden" name="role" value="teacher" />
+                    <div class="mb-3">
+                      <label for="teacher-username" class="form-label">Username / Email</label>
+                      <input type="text" class="form-control" id="teacher-username"
+                             placeholder="Masukkan username atau email" required />
+                    </div>
+                    <div class="mb-3">
+                      <label for="teacher-password" class="form-label">Kata sandi</label>
+                      <input type="password" class="form-control" id="teacher-password"
+                             placeholder="Masukkan kata sandi" required />
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="remember-teacher">
+                        <label class="form-check-label" for="remember-teacher">
+                          Ingat saya
+                        </label>
+                      </div>
+                      <a href="#" class="small text-brand text-decoration-none">
+                        Lupa kata sandi?
+                      </a>
+                    </div>
+                    <button type="submit" class="btn btn-brand w-100">
+                      Masuk sebagai Guru
+                    </button>
+                  </form>
+                </div>
+
+                <!-- TAB ADMIN -->
+                <div class="tab-pane fade" id="tab-admin" role="tabpanel"
+                     aria-labelledby="admin-tab" tabindex="0">
+                  <form class="auth-form" id="login-admin-form">
+                    <input type="hidden" name="role" value="admin" />
+                    <div class="mb-3">
+                      <label for="admin-username" class="form-label">Username</label>
+                      <input type="text" class="form-control" id="admin-username"
+                             placeholder="Masukkan username admin" required />
+                    </div>
+                    <div class="mb-3">
+                      <label for="admin-password" class="form-label">Kata sandi</label>
+                      <input type="password" class="form-control" id="admin-password"
+                             placeholder="Masukkan kata sandi" required />
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="remember-admin">
+                        <label class="form-check-label" for="remember-admin">
+                          Ingat saya
+                        </label>
+                      </div>
+                      <span class="small text-muted">
+                        Akses khusus pihak sekolah.
+                      </span>
+                    </div>
+                    <button type="submit" class="btn btn-brand w-100">
+                      Masuk sebagai Admin
+                    </button>
+                  </form>
+                </div>
+              </div>
+
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-top bg-white">
+    <div class="container py-3 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <small class="text-muted">
+        &copy; <span id="year"></span> SMADA PRESTASI · SMA Negeri 2 Madiun
+      </small>
+      <small class="text-muted">
+        Dibangun untuk mendukung pembelajaran dan prestasi siswa.
+      </small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script login logic (sekalian set tahun footer di dalamnya) -->
+  <script src="./assets/js/auth-login.js"></script>
+
+  <!-- Kalau nanti kamu punya file JS global lain, bisa taruh di sini -->
+  <!-- <script src="./assets/js/main.js"></script> -->
+</body>
+</html>
